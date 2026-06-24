@@ -1,6 +1,6 @@
 # ♻️ Smart Waste Management System for Metropolitan Cities
 
-> **Industry-level IoT + AI web platform for intelligent urban waste monitoring, alert management, and route optimization — built for Pune Metropolitan Region.**
+ **Industry-level IoT + AI web platform for intelligent urban waste monitoring, alert management, and route optimization — built for Pune Metropolitan Region.**
 
 ---
 
@@ -182,6 +182,6 @@ Distance is calculated using the **Haversine Formula** for accurate GPS-based di
 
 ## 👤 Author
 
-**Your Name**
+**Sanika Done**
 Final Year Project — IoT / Smart Cities / Web Development
 SmartInternz Externship Program — 2024
